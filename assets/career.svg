@@ -45,12 +45,12 @@
     <rect x="64" y="150" width="1072" height="426" rx="22" fill="#030407" fill-opacity=".72" stroke="#7aa6ff" stroke-opacity=".15"/>
     <g class="in" style="animation-delay:0.10s">
       <text x="104.0" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="start" style="font-feature-settings:'tnum','zero'">2020</text>
-      <text x="193.2" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2021</text>
-      <text x="345.3" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2022</text>
-      <text x="497.5" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2023</text>
-      <text x="649.6" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2024</text>
-      <text x="802.2" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2025</text>
-      <text x="954.3" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2026</text>
+      <text x="192.9" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2021</text>
+      <text x="344.5" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2022</text>
+      <text x="496.1" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2023</text>
+      <text x="647.8" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2024</text>
+      <text x="799.8" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2025</text>
+      <text x="951.4" y="200.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="middle" style="font-feature-settings:'tnum','zero'">2026</text>
       <path d="M104.0 214 v-6M116.7 214 v-6M129.4 214 v-6M142.2 214 v-6M154.9 214 v-6M167.6 214 v-6M180.3 214 v-6M193.0 214 v-6M205.7 214 v-6M218.5 214 v-6M231.2 214 v-6M243.9 214 v-6M256.6 214 v-6M269.3 214 v-6M282.1 214 v-6M294.8 214 v-6M307.5 214 v-6M320.2 214 v-6M332.9 214 v-6M345.6 214 v-6M358.4 214 v-6M371.1 214 v-6M383.8 214 v-6M396.5 214 v-6M409.2 214 v-6M421.9 214 v-6M434.7 214 v-6M447.4 214 v-6M460.1 214 v-6M472.8 214 v-6M485.5 214 v-6M498.3 214 v-6M511.0 214 v-6M523.7 214 v-6M536.4 214 v-6M549.1 214 v-6M561.8 214 v-6M574.6 214 v-6M587.3 214 v-6M600.0 214 v-6M612.7 214 v-6M625.4 214 v-6M638.2 214 v-6M650.9 214 v-6M663.6 214 v-6M676.3 214 v-6M689.0 214 v-6M701.7 214 v-6M714.5 214 v-6M727.2 214 v-6M739.9 214 v-6M752.6 214 v-6M765.3 214 v-6M778.1 214 v-6M790.8 214 v-6M803.5 214 v-6M816.2 214 v-6M828.9 214 v-6M841.6 214 v-6M854.4 214 v-6M867.1 214 v-6M879.8 214 v-6M892.5 214 v-6M905.2 214 v-6M917.9 214 v-6M930.7 214 v-6M943.4 214 v-6M956.1 214 v-6M968.8 214 v-6M981.5 214 v-6M994.3 214 v-6M1007.0 214 v-6M1019.7 214 v-6M1032.4 214 v-6M1045.1 214 v-6M1057.8 214 v-6M1070.6 214 v-6M1083.3 214 v-6M1096.0 214 v-6" stroke="#fff" stroke-opacity=".18"/>
       <path d="M64 214.5 H1136" stroke="#fff" stroke-opacity=".12"/>
     </g>
@@ -59,13 +59,13 @@
       <text x="1096.0" y="258.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="end" style="font-feature-settings:'tnum','zero'">May 2022 – Present</text>
       <rect x="104" y="274" width="992" height="8" rx="4" fill="#fff" fill-opacity=".05"/>
     </g>
-    <g class="draw" style="animation-delay:0.50s"><rect x="395.3" y="274" width="700.7" height="8" rx="4" fill="#2f6bff" filter="url(#glow)" opacity=".8"/><rect x="395.3" y="274" width="700.7" height="8" rx="4" fill="url(#filament)"/></g>
+    <g class="draw" style="animation-delay:0.50s"><rect x="394.4" y="274" width="701.6" height="8" rx="4" fill="#2f6bff" filter="url(#glow)" opacity=".8"/><rect x="394.4" y="274" width="701.6" height="8" rx="4" fill="url(#filament)"/></g>
     <g class="in" style="animation-delay:0.70s">
-      <path d="M395.3 294 v18" stroke="#fff" stroke-opacity=".12"/><text x="403.3" y="308.0" fill="#8c98b0" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="start">MSD</text>
-      <path d="M547.5 318 v18" stroke="#fff" stroke-opacity=".12"/><text x="555.5" y="332.0" fill="#8c98b0" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="start">Grupo Petrópolis</text>
-      <path d="M776.7 294 v18" stroke="#fff" stroke-opacity=".12"/><text x="784.7" y="308.0" fill="#8c98b0" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="start">Lactalis Group</text>
-      <path d="M890.5 318 v18" stroke="#fff" stroke-opacity=".12"/><text x="898.5" y="332.0" fill="#8c98b0" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="start">Linda Lifetech</text>
-      <path d="M1042.6 294 v18" stroke="#fff" stroke-opacity=".12"/><text x="1034.6" y="308.0" fill="#7aa6ff" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="end">Callink</text>
+      <path d="M394.4 294 v18" stroke="#fff" stroke-opacity=".12"/><text x="402.4" y="308.0" fill="#8c98b0" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="start">MSD</text>
+      <path d="M546.0 318 v18" stroke="#fff" stroke-opacity=".12"/><text x="554.0" y="332.0" fill="#8c98b0" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="start">Grupo Petrópolis</text>
+      <path d="M774.5 294 v18" stroke="#fff" stroke-opacity=".12"/><text x="782.5" y="308.0" fill="#8c98b0" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="start">Lactalis Group</text>
+      <path d="M887.9 318 v18" stroke="#fff" stroke-opacity=".12"/><text x="895.9" y="332.0" fill="#8c98b0" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="start">Linda Lifetech</text>
+      <path d="M1039.5 294 v18" stroke="#fff" stroke-opacity=".12"/><text x="1031.5" y="308.0" fill="#7aa6ff" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="end">Callink</text>
     </g>
     <path d="M104 346 H1096" stroke="#fff" stroke-opacity=".07"/>
     <g class="in" style="animation-delay:0.55s">
@@ -73,9 +73,9 @@
       <text x="1096.0" y="378.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="end" style="font-feature-settings:'tnum','zero'">Aug 2021 – Apr 2022</text>
       <rect x="104" y="394" width="992" height="8" rx="4" fill="#fff" fill-opacity=".05"/>
     </g>
-    <g class="draw" style="animation-delay:0.75s"><rect x="281.6" y="394" width="113.4" height="8" rx="4" fill="#e8eef9" fill-opacity=".45"/></g>
+    <g class="draw" style="animation-delay:0.75s"><rect x="281.0" y="394" width="113.0" height="8" rx="4" fill="#e8eef9" fill-opacity=".45"/></g>
     <g class="in" style="animation-delay:0.95s">
-      <path d="M281.6 414 v18" stroke="#fff" stroke-opacity=".12"/><text x="289.6" y="428.0" fill="#8c98b0" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="start">Poliedro Educação</text>
+      <path d="M281.0 414 v18" stroke="#fff" stroke-opacity=".12"/><text x="289.0" y="428.0" fill="#8c98b0" font-family="Geist, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400" text-anchor="start">Poliedro Educação</text>
     </g>
     <path d="M104 466 H1096" stroke="#fff" stroke-opacity=".07"/>
     <g class="in" style="animation-delay:0.80s">
@@ -83,7 +83,7 @@
       <text x="1096.0" y="498.0" fill="#8c98b0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" text-anchor="end" style="font-feature-settings:'tnum','zero'">Jun 2020 – Jul 2021</text>
       <rect x="104" y="514" width="992" height="8" rx="4" fill="#fff" fill-opacity=".05"/>
     </g>
-    <g class="draw" style="animation-delay:1.00s"><rect x="104.0" y="514" width="177.1" height="8" rx="4" fill="#e8eef9" fill-opacity=".45"/></g>
+    <g class="draw" style="animation-delay:1.00s"><rect x="104.0" y="514" width="176.5" height="8" rx="4" fill="#e8eef9" fill-opacity=".45"/></g>
 
   </g>
   <rect x=".5" y=".5" width="1199" height="623" rx="23.5" stroke="#fff" stroke-opacity=".08"/>
